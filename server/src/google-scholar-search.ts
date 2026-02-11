@@ -56,7 +56,7 @@ export async function searchGoogleScholar(
             'Connection': 'keep-alive',
         };
 
-        const response = await axios.default.get(url, { headers });
+        const response = await axios.get(url, { headers });
         const $ = cheerio.load(response.data);
         
         const results: ScholarResult[] = [];
